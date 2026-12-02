@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="230" viewBox="0 0 400 230" role="img" aria-label="IT Stok Takip: Donanım, lisans ve sarf malzemesi stoğunu tek panelden takip et.">
+<title>IT Stok Takip: Donanım, lisans ve sarf malzemesi stoğunu tek panelden takip et.</title>
+<rect x="1" y="1" width="398" height="228" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+<rect x="26" y="24" width="13" height="13" rx="2.5" fill="none" stroke="#C9D1D9" stroke-width="2"/><rect x="43" y="24" width="13" height="13" rx="2.5" fill="none" stroke="#C9D1D9" stroke-width="2"/><rect x="60" y="24" width="13" height="13" rx="2.5" fill="none" stroke="#C9D1D9" stroke-width="2"/><rect x="26" y="41" width="13" height="13" rx="2.5" fill="none" stroke="#C9D1D9" stroke-width="2"/><rect x="43" y="41" width="13" height="13" rx="2.5" fill="none" stroke="#C9D1D9" stroke-width="2"/><rect x="60" y="41" width="13" height="13" rx="2.5" fill="#3FB950" stroke="#3FB950" stroke-width="2"/><rect x="26" y="58" width="13" height="13" rx="2.5" fill="none" stroke="#C9D1D9" stroke-width="2"/><rect x="43" y="58" width="13" height="13" rx="2.5" fill="none" stroke="#C9D1D9" stroke-width="2"/><rect x="60" y="58" width="13" height="13" rx="2.5" fill="none" stroke="#C9D1D9" stroke-width="2"/>
+<rect x="264" y="34" width="110" height="26" rx="6" fill="#21262D" stroke="#30363D"/><text x="319.0" y="52" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#C9D1D9">Canlı sürüm</text>
+<text x="26" y="100" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#E6EDF3">IT Stok Takip</text>
+<text x="26" y="132" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#8B949E">Donanım, lisans ve sarf malzemesi</text><text x="26" y="157" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#8B949E">stoğunu tek panelden takip et.</text>
+<line x1="26" y1="180" x2="374" y2="180" stroke="#30363D"/>
+<circle cx="32" cy="203" r="6" fill="#3178C6"/>
+<text x="46" y="208" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#C9D1D9">TypeScript<tspan fill="#8B949E"> · Next.js · PostgreSQL</tspan></text>
+<text x="374" y="209" text-anchor="end" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#3FB950">→</text>
+</svg>

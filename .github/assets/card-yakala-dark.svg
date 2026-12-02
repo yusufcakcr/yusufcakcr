@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="230" viewBox="0 0 400 230" role="img" aria-label="Yakala: Tek kısayolla ekrandakini yakala, sonra bir AI ajanıyla işle.">
+<title>Yakala: Tek kısayolla ekrandakini yakala, sonra bir AI ajanıyla işle.</title>
+<rect x="1" y="1" width="398" height="228" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+<path d="M26 38V24H40 M60 24H74V38 M74 58V72H60 M40 72H26V58" fill="none" stroke="#C9D1D9" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="48" r="7" fill="#3FB950"/>
+<rect x="346" y="34" width="28" height="26" rx="6" fill="#21262D" stroke="#30363D"/><text x="360.0" y="52" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#C9D1D9">B</text><rect x="295" y="34" width="45" height="26" rx="6" fill="#21262D" stroke="#30363D"/><text x="317.5" y="52" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#C9D1D9">Alt</text><rect x="236" y="34" width="53" height="26" rx="6" fill="#21262D" stroke="#30363D"/><text x="262.5" y="52" text-anchor="middle" font-family="'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#C9D1D9">Ctrl</text>
+<text x="26" y="100" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#E6EDF3">Yakala</text>
+<text x="26" y="132" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#8B949E">Tek kısayolla ekrandakini yakala,</text><text x="26" y="157" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#8B949E">sonra bir AI ajanıyla işle.</text>
+<line x1="26" y1="180" x2="374" y2="180" stroke="#30363D"/>
+<circle cx="32" cy="203" r="6" fill="#3572A5"/>
+<text x="46" y="208" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#C9D1D9">Python<tspan fill="#8B949E"> · Windows · TR/EN</tspan></text>
+<text x="374" y="209" text-anchor="end" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#3FB950">→</text>
+</svg>
