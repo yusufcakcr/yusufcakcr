@@ -5,7 +5,7 @@
   <img alt="Merhaba, ben Yusuf. Kendi yaptığım araçlar ve projeler" src=".github/assets/banner-light.svg" width="100%">
 </picture>
 
-IT Support tarafındayım. Kendi yaptığım araçlar ve projeler aşağıda.
+Windows için küçük araçlar ve Next.js ile web uygulamaları yazıyorum.
 
 <img alt="Python" src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=white">
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=white">
@@ -36,5 +36,5 @@ IT Support tarafındayım. Kendi yaptığım araçlar ve projeler aşağıda.
 | Proje | Ne yapar | Nerede çalışır |
 | --- | --- | --- |
 | [Yakala](https://github.com/yusufcakcr/yakala) | `Ctrl+Alt+B` ile o an açık sayfanın adresini, panodakini ve pencereyi bir karta yazar; kartları sonra bir AI ajanı işler. | Windows 10/11, Python 3.10+ |
-| [IT&nbsp;Stok&nbsp;Takip](https://github.com/yusufcakcr/it-stok-takip) | Donanım, yazılım lisansı ve sarf malzemesi envanteri; stok giriş çıkış kaydı ve rol bazlı yetki. | Web: [canlı sürüm](https://it-stok-takip-eta.vercel.app) |
+| [IT&nbsp;Stok&nbsp;Takip](https://github.com/yusufcakcr/it-stok-takip) | Donanım, yazılım lisansı ve sarf malzemesi envanteri; stok giriş çıkış kaydı ve rol bazlı yetki. | Web: [canlı sürüm](https://it-stok-takip-eta.vercel.app) (giriş&nbsp;gerekir) |
 | [Efsane 11](https://github.com/yusufcakcr/efsane-11) | Efsane oyunculardan kadro kur, kaptan seç, turnuvada oynat, kadro görselini paylaş. | Web: [tarayıcıda oyna](https://efsane-11.vercel.app) |
